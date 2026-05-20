@@ -43,3 +43,9 @@ variable "cost_center" {
   description = "Tag value applied to billable resources."
   default     = "platform"
 }
+
+variable "enable_nat_gateway" {
+  type        = bool
+  description = "Whether to create the NAT gateway and its EIP. Set to false to skip (saves cost; private subnets lose outbound internet)."
+  default     = false
+}
