@@ -1,0 +1,39 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+terraform.tfvars
+*.tfvars
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Environment-specific files
+*.auto.tfvars
+!dev.auto.tfvars
+!staging.auto.tfvars
+!prod.auto.tfvars
+
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logging
+*.log
+
+# CI/CD
+.github/workflows/secrets/
