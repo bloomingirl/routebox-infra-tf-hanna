@@ -4,7 +4,19 @@
 
 This repository contains the Infrastructure-as-Code (IaC) for provisioning and managing RouteBox's AWS cloud resources. It implements cloud-native best practices including modular resource definitions, environment separation, and automated state management.
 
+## RouteBox Platform
+
+This repository is one component of the RouteBox platform.
+
+Related repositories:
+- routebox-infra-tf-hanna (this repository)
+- [routebox-shipments-api-hanna](https://github.com/hannamarusych/routebox-shipments-api-hanna)
+- [routebox-tracking-events-hanna](https://github.com/hannamarusych/routebox-tracking-events-hanna)
+- routebox-route-optimizer-hanna
+- routebox-ops-console-hanna
+
 ---
+
 
 ## 📋 What is RouteBox?
 
